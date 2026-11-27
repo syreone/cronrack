@@ -1,3 +1,7 @@
+> [!NOTE]
+> This is an automatically synced mirror of [diischm/cronrack](https://github.com/diischm/cronrack).
+> I (syreone) only work on the frontend of this project.
+
 <p align="center">
   <a href="https://github.com/diischm/cronrack/actions/workflows/ci.yml"><img src="https://github.com/diischm/cronrack/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/diischm/cronrack?style=flat-square&color=f26b2e&labelColor=0b0c0f" alt="License"></a>
